@@ -25,6 +25,8 @@ public class SokobanSolver {
 
     // --------- METHODES PRINCIPALES ------------------
 
+
+    //Astar
     public static void solve(String[] level, String name) {
         long startTime = System.currentTimeMillis();
         SokobanState initialState = new SokobanState(level);
@@ -106,10 +108,6 @@ public class SokobanSolver {
 
     public static boolean isBoxSymbol(char c) {
         return ALL_BOX_SYMBOLS.contains(c);
-    }
-
-    public static char getBoxName(char c) {
-        return c;
     }
 
 }

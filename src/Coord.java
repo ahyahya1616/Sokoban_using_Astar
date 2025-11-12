@@ -1,7 +1,8 @@
 
 import java.util.Objects;
 
-//La classe Coord est une structure de données générique qui stocke une simple paire de coordonnées (r, c) (ligne, colonne) et est principalement utilisée pour définir les emplacements statiques des cibles (TARGETS) sur le plateau.
+//La classe Coord est une structure de données générique qui stocke une simple paire de coordonnées (r, c) (ligne, colonne)
+// et est principalement utilisée pour définir les emplacements statiques des cibles (TARGETS) sur le plateau.
 class Coord implements Comparable<Coord> {
     public final int r;
     public final int c;
